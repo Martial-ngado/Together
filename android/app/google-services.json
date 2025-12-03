@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "516559039174",
+    "project_id": "disparu-db083",
+    "storage_bucket": "disparu-db083.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516559039174:android:def0eb8a709ddee408c5c7",
+        "android_client_info": {
+          "package_name": "com.example.disparu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADeAj56eYtUDGmHVu3FAq8n_mOmMJ-2xg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
