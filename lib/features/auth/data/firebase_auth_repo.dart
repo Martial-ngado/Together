@@ -1,9 +1,11 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:disparu/features/auth/domain/entities/app_user.dart';
 import 'package:disparu/features/auth/domain/repository/auth_repo.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
 class FirebaseAuthRepo implements AuthRepo{
   final FirebaseAuth firebaseAuth = FirebaseAuth.instance;
+  final FirebaseFirestore firebaseFirestore = FirebaseFirestore.instance;
   @override
   Future<AppUser?> LoginWithEmailPassword(String email, String password) async {
     //attemps to sign
@@ -44,6 +46,8 @@ class FirebaseAuthRepo implements AuthRepo{
       );
 
       //return the AppUser
+        //  save user to firestore
+      await firebaseFirestore.collection("users").doc(user.uid).set(user.toJson());
       return user;
 
     }

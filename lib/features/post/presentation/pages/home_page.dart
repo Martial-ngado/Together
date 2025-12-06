@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
+import '../../../../components/my_drawer.dart';
 import '../../../auth/presentation/cubits/auth_cubit.dart';
 
 class home_page extends StatefulWidget {
@@ -19,11 +20,12 @@ appBar: AppBar(
   centerTitle: true,
   actions: [
     IconButton(onPressed: (){
-      context.read<AuthCubit>().logout();
-    }, icon: const Icon(Icons.logout))
+    }, icon: const Icon(Icons.notifications))
   ],
 ),
+drawer: My_drawer(),
+);
 
-    );
+
   }
 }

@@ -4,6 +4,7 @@ import 'package:disparu/features/auth/presentation/cubits/auth_cubit.dart';
 import 'package:disparu/features/auth/presentation/pages/login_page.dart';
 import 'package:disparu/features/post/presentation/pages/home_page.dart';
 import 'package:disparu/features/post/presentation/pages/splash.dart';
+import 'package:disparu/profile/presentation/profile_page.dart';
 import 'package:disparu/themes/light_mode.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
